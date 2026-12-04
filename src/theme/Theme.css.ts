@@ -89,6 +89,35 @@ export const [themeClass, vars] = createTheme(themeTokens);
 
 export const darkThemeClass = createTheme(vars, {
     ...themeTokens,
+    button: {
+        ...themeTokens.button,
+        variants: {
+            fill: {
+                background: '#F8F8FA',
+                color: '#18181B',
+                borderColor: 'transparent',
+                hoverBackground: '#E4E4E7',
+                activeBackground: '#D4D4D8',
+                disabledBackground: '#F8F8FA',
+            },
+            outline: {
+                background: '#18181B',
+                color: '#F8F8FA',
+                borderColor: '#F8F8FA',
+                hoverBackground: '#303037',
+                activeBackground: '#41414A',
+                disabledBackground: '#18181B',
+            },
+            text: {
+                background: '#18181B',
+                color: '#F8F8FA',
+                borderColor: 'transparent',
+                hoverBackground: '#303037',
+                activeBackground: '#41414A',
+                disabledBackground: '#18181B',
+            },
+        },
+    },
     calendar: {
         ...themeTokens.calendar,
         background: '#18181B',
@@ -104,5 +133,4 @@ export const darkThemeClass = createTheme(vars, {
         selectedForeground: '#18181B',
         todayDot: '#B6A4FF',
     },
-
 });

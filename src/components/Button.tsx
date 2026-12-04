@@ -2,6 +2,9 @@ import type { ButtonProps } from './ButtonProps.ts';
 import * as styles from './Button.css';
 import type {ElementType} from "react";
 
+/**
+ * Кнопка с поддержкой различных вариантов оформления, размеров и отображения в виде ссылки.
+ */
 export function Button({
                            children,
                            variant = 'fill',

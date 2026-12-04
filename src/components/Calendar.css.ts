@@ -159,3 +159,7 @@ export const todayButton = style({
     gap: '8px',
     flexShrink: 0,
 });
+
+export const row = style({
+    display: 'contents',
+});
