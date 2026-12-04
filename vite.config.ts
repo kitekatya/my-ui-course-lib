@@ -1,6 +1,6 @@
 import react, { reactCompilerPreset } from '@vitejs/plugin-react'
 import babel from '@rolldown/plugin-babel'
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vitest/config'
 import { vanillaExtractPlugin } from '@vanilla-extract/vite-plugin';
 
 const name = 'my-ui-course-lib'
@@ -12,6 +12,10 @@ export default defineConfig({
     babel({ presets: [reactCompilerPreset()] }),
     vanillaExtractPlugin(),
   ],
+  test: {
+    environment: 'jsdom',
+    setupFiles: ['./tests/setup.ts'],
+  },
   build: {
     cssCodeSplit: false,
 
